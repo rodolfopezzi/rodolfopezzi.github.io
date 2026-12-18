@@ -172,6 +172,34 @@
 
     .sidebar-links a:hover { color: var(--red-lt); text-decoration: underline; }
 
+    .affil-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 0.7rem;
+    }
+
+    .affil-logos {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.8rem;
+    }
+
+    .affil-logos a {
+      display: inline-block;
+      line-height: 0;
+      background: #fff;
+      padding: 6px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .affil-logos a:hover { border-color: var(--red); box-shadow: 0 1px 4px rgba(217,61,4,0.15); }
+    .affil-logos img { height: 34px; width: auto; display: block; }
+
     main {
       flex: 1;
       padding: 3rem 4rem 4rem 3.5rem;
@@ -511,9 +539,9 @@
       <div>
         <div class="sidebar-name">Rodolfo Pezzi</div>
         <div class="sidebar-role">
-          PhD Candidate in Sociology<br />
-          Department of Sociology<br />
-          Trinity College Dublin
+          Postdoctoral Researcher<br />
+          ERC Project Rethinking Work<br />
+          Universit&eacute; libre de Bruxelles
         </div>
       </div>
 
@@ -522,7 +550,7 @@
       <ul class="sidebar-links">
         <li>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z"/></svg>
-          Dublin, Ireland
+          Brussels, Belgium
         </li>
         <li>
           <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
@@ -541,6 +569,23 @@
           <a href="https://orcid.org/0000-0003-0740-5759" target="_blank">ORCID</a>
         </li>
       </ul>
+
+      <hr class="sidebar-divider" />
+
+      <div>
+        <div class="affil-label">Affiliations</div>
+        <div class="affil-logos">
+          <a href="https://rethinkingwork.droit.ulb.be/en/team" target="_blank" title="ERC Project Rethinking Work">
+            <img src="rethinkingwork.png" alt="Rethinking Work" />
+          </a>
+          <a href="https://www.ulb.be" target="_blank" title="Universit&eacute; libre de Bruxelles">
+            <img src="ulb.png" alt="Universit&eacute; libre de Bruxelles" />
+          </a>
+          <a href="https://cdps.ulb.be" target="_blank" title="Centre de droit public et social">
+            <img src="cdps.png" alt="Centre de droit public et social" />
+          </a>
+        </div>
+      </div>
     </aside>
 
     <main>
@@ -550,14 +595,13 @@
       <section id="about">
         <h2 class="section-head">About</h2>
         <p>
-          I am a PhD candidate in Sociology at Trinity College Dublin, supervised by Dr. Yekaterina Chzhen. My research sits at the intersection of social stratification, sociology of education, and life course inequalities, with a focus on how social origin shapes educational pathways from childhood to early adulthood.
+          I am a sociologist working on social stratification, the sociology of education, and life course inequalities. From January 2027 I am a Postdoctoral Researcher at the Universit&eacute; libre de Bruxelles (ULB), within the ERC project <em>Rethinking work beyond productivism from labour law and its uses</em> (PI: Prof. &Eacute;lise Dermine).
         </p>
         <p>
-          My doctoral research focuses on how educational inequalities emerge and develop across the life course. Using longitudinal panel data from the National Educational Panel Study (NEPS), Growing Up in Ireland (GUI), and the COVID Social Mobility and Opportunities (COSMO) study, I analyse how differences in family resources shape educational trajectories across institutional contexts.
+          I completed my PhD in Sociology at Trinity College Dublin in 2026, supervised by Dr. Yekaterina Chzhen. My doctoral research examined how educational inequalities emerge and develop across the life course. Using longitudinal panel data from the National Educational Panel Study (NEPS), Growing Up in Ireland (GUI), and the COVID Social Mobility and Opportunities (COSMO) study, I analysed how differences in family resources shape educational trajectories across institutional contexts.
         </p>
         <p>
-          In the academic year 2025&ndash;2026 I also served as Lecturer in Social Inequality and Intergroup Relations at Dublin City University. Between September and December 2025 I was a visiting researcher at the DemoSoc Group, Universitat Pompeu Fabra, Barcelona, hosted by Dr. Luis Ortiz-Gervasi.
-        </p>
+          Before joining ULB, I worked as a Research Assistant on a global study of young carers at Trinity College Dublin and taught Social Inequality and Intergroup Relations at Dublin City University. In 2025 I was a visiting researcher at the DemoSoc Group, Universitat Pompeu Fabra, Barcelona, hosted by Dr. Luis Ortiz-Gervasi.
         </p>
       </section>
 
@@ -585,23 +629,21 @@
         <h2 class="section-head">Work in progress</h2>
 
       <div class="pub-entry">
-            <div class="pub-title">Social origin and the risk of dropout: the stratification of higher education trajectories in Ireland</div>
-            <div class="pub-meta">Pezzi, R., Ortiz-Gervasi, L. and Chzhen, Y.</div>
-            <span class="pub-status status-progress">Under review (R&R)</span>
+            <div class="pub-title">Social origin and the risk of non-completion: the stratification of higher education trajectories in Ireland</div>
+            <div class="pub-meta">Pezzi, R., Chzhen, Y. and Ortiz-Gervasi, L.</div>
+            <span class="pub-status status-progress">Revise and resubmit</span>
           </div>
 
       <div class="pub-entry">
             <div class="pub-title">Higher expectations, flatter gradients? Ethnic and socioeconomic patterns in post-16 educational expectations in England</div>
             <div class="pub-meta">Pezzi, R. and Chzhen, Y.</div>
-            <span class="pub-status status-progress">Under review (R&R)</span>
+            <span class="pub-status status-progress">Revise and resubmit</span>
           </div>
       
-      <div class="pub-group">
            <div class="pub-entry">
             <div class="pub-title">Inequalities in children's learning environments and skills during the Covid-19 pandemic: Evidence from Germany</div>
             <div class="pub-meta">Pezzi, R. and Chzhen, Y.</div>
             <span class="pub-status status-review">Working paper</span>
-          </div>
           </div>
       </section>
 
@@ -635,13 +677,40 @@
         <h2 class="section-head">Curriculum vitae</h2>
 
         <div class="cv-section">
+          <div class="cv-section-title">Academic positions</div>
+          <div class="cv-row">
+            <span class="cv-dates">2027&ndash;present</span>
+            <div class="cv-desc">
+              <strong>Postdoctoral Researcher</strong>
+              <span>Universit&eacute; libre de Bruxelles (ULB), Belgium</span>
+              <span class="cv-note">ERC project: Rethinking work beyond productivism from labour law and its uses. PI: &Eacute;lise Dermine</span>
+            </div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-dates">Sept.&ndash;Nov. 2026</span>
+            <div class="cv-desc">
+              <strong>Research Assistant</strong>
+              <span>Global study of young carers: causes and consequences, Trinity College Dublin</span>
+              <span class="cv-note">PI: Yekaterina Chzhen</span>
+            </div>
+          </div>
+          <div class="cv-row">
+            <span class="cv-dates">2025&ndash;2026</span>
+            <div class="cv-desc">
+              <strong>Lecturer</strong>
+              <span>Social Inequality and Intergroup Relations, Dublin City University</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cv-section">
           <div class="cv-section-title">Education</div>
           <div class="cv-row">
-            <span class="cv-dates">2022&ndash;present</span>
+            <span class="cv-dates">2022&ndash;2026</span>
             <div class="cv-desc">
               <strong>PhD in Sociology</strong>
               <span>Trinity College Dublin, Ireland</span>
-              <span class="cv-note">Thesis: Socioeconomic inequality and educational pathways from childhood to early adulthood. 
+              <span class="cv-note">Thesis: Socioeconomic inequality and educational pathways from childhood to early adulthood</span>
               <span>Supervisor: Dr. Yekaterina Chzhen</span>
             </div>
           </div>
@@ -672,6 +741,15 @@
           </div>
         </div>
 
+        <div class="cv-section">
+          <div class="cv-section-title">Awards and scholarships</div>
+          <div class="cv-row"><span class="cv-dates">2025</span><div class="cv-desc"><strong>ECSR Visitor Grant</strong><span>European Consortium for Sociological Research</span></div></div>
+          <div class="cv-row"><span class="cv-dates">2025</span><div class="cv-desc"><strong>Dermot McAleese Teaching Assistant Award</strong><span>Trinity College Dublin</span></div></div>
+          <div class="cv-row"><span class="cv-dates">2024</span><div class="cv-desc"><strong>Dermot McAleese Teaching Assistant Award, Certificate of Merit</strong><span>Trinity College Dublin</span></div></div>
+          <div class="cv-row"><span class="cv-dates">2023</span><div class="cv-desc"><strong>TRiSS Travel Bursary</strong><span>Trinity Research in Social Sciences</span></div></div>
+          <div class="cv-row"><span class="cv-dates">2022</span><div class="cv-desc"><strong>PhD scholarship in Sociology</strong><span>Trinity College Dublin (48 months)</span></div></div>
+        </div>
+
         <a class="cv-download" href="Pezzi_CV.pdf" target="_blank">
           &#8659; Download full CV (PDF)
         </a>
@@ -680,6 +758,13 @@
       <!-- CONFERENCES -->
       <section id="conferences">
         <h2 class="section-head">Conference presentations</h2>
+
+        <div class="conf-entry">
+          <span class="conf-date">Nov. 2026</span>
+          <div class="conf-body">
+            <strong>Growing Up in Ireland Annual Conference <span class="conf-type">Oral</span></strong>
+          </div>
+        </div>
 
         <div class="conf-entry">
           <span class="conf-date">June 2026</span>
@@ -738,10 +823,11 @@
         <div class="cv-section">
           <div class="cv-section-title">Lecturer</div>
           <div class="cv-row">
-            <span class="cv-dates">Nov. 2025&ndash;present</span>
+            <span class="cv-dates">2025&ndash;2026</span>
             <div class="cv-desc">
               <strong>Social Inequality and Intergroup Relations</strong>
               <span>Dublin City University</span>
+              <span class="cv-note">Undergraduate module on material and status inequality, class structure and social mobility, class and gender in education, poverty and social exclusion, and prejudice and intergroup relations.</span>
             </div>
           </div>
         </div>
@@ -752,24 +838,28 @@
             <span class="cv-dates">2024</span>
             <div class="cv-desc">
               <strong>Inequality in the 21st Century</strong>
+              <span class="cv-note">Trinity Elective on the causes and consequences of economic and social inequality: measurement, poverty, social class, social mobility, gender, intersectionality and a just transition to Net Zero. Led weekly tutorials.</span>
             </div>
           </div>
           <div class="cv-row">
             <span class="cv-dates">2024&ndash;2025</span>
             <div class="cv-desc">
               <strong>Introduction to Social Research</strong>
+              <span class="cv-note">Second-year module on quantitative social research: research design, sampling, measurement, survey methods, secondary data and ethics, and introductory data analysis and statistical inference. Led weekly tutorials.</span>
             </div>
           </div>
           <div class="cv-row">
             <span class="cv-dates">2023&ndash;2024</span>
             <div class="cv-desc">
-              <strong>Researching Society</strong>
+              <strong>Researching Society (Stata software)</strong>
+              <span class="cv-note">Third-year module on inferential statistics for social scientists. Taught the weekly Stata labs, from descriptive analysis and hypothesis testing to linear, interaction and logistic regression models with real survey data.</span>
             </div>
           </div>
           <div class="cv-row">
             <span class="cv-dates">2022&ndash;2023</span>
             <div class="cv-desc">
               <strong>Introduction to Sociology</strong>
+              <span class="cv-note">First-year module introducing core sociological concepts and theories, from Durkheim, Marx and Weber to contemporary research on social networks, inequality, gender, ethnicity and demographic change. Led weekly tutorials.</span>
             </div>
           </div>
         </div>
@@ -800,12 +890,13 @@
         </div>
       </section>
 
+      </div><!-- end main-inner -->
     </main>
   </div>
   </div><!-- end layout-outer -->
 
   <footer>
-    &copy; 2026 Rodolfo Pezzi &mdash; Last updated May 2026
+    &copy; 2026 Rodolfo Pezzi &middot; Last updated December 2026
   </footer>
 
 </body>
